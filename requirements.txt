@@ -1,0 +1,7 @@
+fastapi
+db-sqlite3
+pydantic
+uvicorn
+streamlit 
+matplotlib
+pandas
